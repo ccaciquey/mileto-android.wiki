@@ -15,5 +15,4 @@ Notas a tener en cuenta:
 - Perfil (ranking por tiempo, claridad de resolución de la tarea): permitirá escoger que tutor/profesor realizará el trabajo del estudiante.
 - Calificación por estrellas previo a la búsqueda de tutores/profesores (basicamente filtros): Permitirá optimizar la búsqueda del tutor/profesor deseado.
 - Permitir hacer preguntas luego de la resolución (chat): Brindará una mejor experiencia por si aún hay dudas que resolver.
-
-resoluciones de examenes 
+- Resoluciones de exámenes de admisión.
