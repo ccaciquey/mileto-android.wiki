@@ -3,11 +3,11 @@ Carlos
 - Costos de la cuenta gratuita:
 Para base de datos: https://aws.amazon.com/es/rds/postgresql/pricing/ (0,018 USD por hora), libre por 12 meses, luego de eso se paga $0.018 por la instancia en un solo SITE(una sola región de disponibilidad) con las siguientes caracteristicas:
 
-También existe el modelo de comprar la reserva el servicio de base de datos por 1 año o 3 años, la configuración más básica:
-Modelo		Cantidad de núcleos	CPU virtual*	Créditos por hora de CPU	Memoria (GiB)	Red (Gbps)
-db.t3.micro	1			2		12				1		Hasta 5
-db.t3.small	1			2		24				2		Hasta 5
-db.t3.medium	1			2		24				4		Hasta 5
+También existe el modelo de comprar la reserva el servicio de base de datos por 1 año o 3 años, la configuración más básica la podemos ver acá:
+https://aws.amazon.com/es/rds/instance-types/
+
+Los conceptos de créditos por cpu los podemos ver acá:
+https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/burstable-credits-baseline-concepts.html
 
 Janet / Jose
 - Terminar las HU (github wiki) (Jose apoyo).
